@@ -1,16 +1,14 @@
 ---
-title: 'Adobe Commerce 2.4.1: dotdigital Page Builder 양식을 저장할 때 빈 페이지가 표시됨'
+title: 'Adobe Commerce 2.4.1: dotdigital Page Builder 양식이 저장될 때 빈 페이지가 표시됨'
 description: 이 문서에서는 Safari 브라우저를 사용할 때 관리 패널에서 Dotdigital Page Builder 양식을 저장한 후 빈 웹 페이지를 표시하는 Adobe Commerce 2.4.1의 알려진 문제에 대한 해결 방법을 제공합니다.
 exl-id: 682eac73-1ad2-4093-acfb-6a8da4c05cf5
 feature: Page Builder
 role: Developer
 source-git-commit: 2aeb2355b74d1cdfc62b5e7c5aa04fcd0a654733
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '273'
 ht-degree: 0%
-
 ---
-
 # Adobe Commerce 2.4.1: dotdigital Page Builder 양식이 저장될 때 빈 페이지가 표시됨
 
 이 문서에서는 Safari 브라우저를 사용할 때 관리 패널에서 Dotdigital Page Builder 양식을 저장한 후 빈 웹 페이지를 표시하는 Adobe Commerce 2.4.1의 알려진 문제에 대한 해결 방법을 제공합니다.
@@ -44,7 +42,7 @@ ht-degree: 0%
 
 ## 관련 읽기
 
-* [페이지 빌더란 무엇입니까?개발자 설명서에서 &#x200B;](https://developer.adobe.com/commerce/frontend-core/page-builder/).
+* [페이지 빌더란 무엇입니까?](https://developer.adobe.com/commerce/frontend-core/page-builder/) 개발자 설명서에서 확인할 수 있습니다.
 * 개발자 설명서에서 [페이지 빌더 설정](https://experienceleague.adobe.com/docs/commerce-admin/page-builder/setup.html?lang=ko)을 참조하십시오.
 * 사용 안내서의 [페이지 빌더](https://experienceleague.adobe.com/ko/docs/commerce-admin/page-builder/introduction).
 * 사용 안내서의 [페이지 빌더 - 요소](https://experienceleague.adobe.com/ko/docs/commerce-admin/page-builder/workspace#elements).
